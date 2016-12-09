@@ -3,13 +3,13 @@ We have an API, so you can integrate it on your plugins on any message, even if 
 
 Here are some steps to setup the API correctly:
 
-1. ### Download the right API version ###
+1- Download the right API version
 
 It's important to have the same version of the plugin installed on the server, so you don't miss any features or try to use some you don't have yet.
 
 Choose the right version from the list on the bottom of this page.
 
-2. Add it as dependency on your IDE
+2- Add it as dependency on your IDE
 
 The second step is to add it as your dependency on your IDE. The steps are different for each IDE, but I'll leave a list here to the wiki of the most famous ones.
 
