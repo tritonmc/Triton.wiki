@@ -13,8 +13,8 @@ Choose the right version from the list on the bottom of this page.
 
 The second step is to add it as your dependency on your IDE. The steps are different for each IDE, but I'll leave a list here to the wiki of the most famous ones.
 
-[Eclipse](http://stackoverflow.com/questions/3280353/how-to-import-a-jar-in-eclipse)
-[NetBeans](http://stackoverflow.com/questions/4879903/how-to-add-a-jar-in-netbeans)
+* [Eclipse](http://stackoverflow.com/questions/3280353/how-to-import-a-jar-in-eclipse)
+* [NetBeans](http://stackoverflow.com/questions/4879903/how-to-add-a-jar-in-netbeans)
 
 (More steps coming soon)
 
