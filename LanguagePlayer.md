@@ -1,5 +1,3 @@
-# LanguagePlayer
-
 Why is it useful? LanguagePlayer is an object that stores the player language.
 
 How to get it?  
