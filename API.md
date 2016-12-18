@@ -14,7 +14,7 @@ Here are some steps to setup the API correctly:
  * [NetBeans](http://stackoverflow.com/questions/4879903/how-to-add-a-jar-in-netbeans)
 
 3. **Hook into MLP**  
- To do this, you can use `MultiLanguagePlugin.get()` which will return the MLP plugin instance. You can get almost anything with it. Take a look at the sidebar on your right to navigate through the API.
+ To do this, you can use `MultiLanguagePlugin.get()`, which will return the MLP plugin instance. You can get almost anything with it. Take a look at the sidebar on your right to navigate through the API.
 
 **Old API Versions Download:**
 
