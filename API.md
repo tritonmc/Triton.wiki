@@ -18,6 +18,9 @@ Here are some steps to setup the API correctly:
 
 **Old API Versions Download:**
 
+* [0.2.2](https://mega.nz/#!dlwD0LwZ!nCwFitV03UfH03FXxybcAbbRmviGSxgUv2Smu0xkj_U)
+* [0.2.1 and 0.2.1b](https://mega.nz/#!54omCCxR!BshyZ_SFMmtV2PempKuM0hHz-O6OcMlCt9dTorHRNEY)
+* [0.2.0](https://mega.nz/#!lloQEQZb!DFftC43A9Co10OSzDqyILqmKsmz9JrUUICh---hGmbA)
 * [0.1.2 to 0.1.4](https://mega.nz/#!VxJF2KQb!GSn3XrZl4zUrm2J_ZokTKcqwAfhQjZhanr42YdfRBE4)
 * [0.1.1](https://mega.nz/#!M8YChTYa!VR43rLSPCfIwtXfl7anBgrUotRaXs9QeGf8xvygQ8tg)
 * [0.1.0](https://mega.nz/#!hlgCDYpL!jaWpK4KiHW5Upx2Ky2ro66pswQDidVYekELxJJJk6gE)
