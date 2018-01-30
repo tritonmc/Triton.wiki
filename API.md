@@ -7,7 +7,7 @@ Here are some steps to setup the API correctly:
  It's important to have the same version of the plugin installed on the server, so you don't miss any features or try to use some you don't have yet.  
  Choose the right version from the list on the bottom of this page.
 
-2. **Add it as dependency on your IDE**  
+2. **Add it as a dependency on your IDE**  
  The second step is to add it as your dependency on your IDE. The steps are different for each IDE, but I'll leave a list here to the wiki of the most famous ones.
 
  * [Eclipse](http://stackoverflow.com/questions/3280353/how-to-import-a-jar-in-eclipse)
@@ -19,7 +19,7 @@ Here are some steps to setup the API correctly:
 
 **Old API Versions Download:**
 
-* [0.5.0 to 0.5.5](http://rexcantor64.com/multilanguageplugin/api/MultiLanguageAPI-v0.5.0.jar)
+* [0.5.0 to 0.5.6](http://rexcantor64.com/multilanguageplugin/api/MultiLanguageAPI-v0.5.0.jar)
 * [0.4.0](http://rexcantor64.com/multilanguageplugin/api/MultiLanguageAPI-v0.4.0.jar)
 * [0.2.3 to 0.3.3](http://cdn.clout-team.com/rexcantor64/multilanguageplugin/api/MultiLanguageAPI-v0.2.3.jar)
 * [0.2.2 and 0.2.2b](http://cdn.clout-team.com/rexcantor64/multilanguageplugin/api/MultiLanguageAPI-v0.2.2.jar)
