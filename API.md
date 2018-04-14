@@ -19,13 +19,13 @@ Here are some steps to setup the API correctly:
 
 **Old API Versions Download:**
 
-* [0.5.0 to 0.6.2](http://rexcantor64.com/multilanguageplugin/api/MultiLanguageAPI-v0.5.0.jar)
-* [0.4.0](http://rexcantor64.com/multilanguageplugin/api/MultiLanguageAPI-v0.4.0.jar)
-* [0.2.3 to 0.3.3](http://cdn.clout-team.com/rexcantor64/multilanguageplugin/api/MultiLanguageAPI-v0.2.3.jar)
-* [0.2.2 and 0.2.2b](http://cdn.clout-team.com/rexcantor64/multilanguageplugin/api/MultiLanguageAPI-v0.2.2.jar)
-* [0.2.1 and 0.2.1b](http://cdn.clout-team.com/rexcantor64/multilanguageplugin/api/MultiLanguageAPI-v0.2.1.jar)
-* [0.2.0](http://cdn.clout-team.com/rexcantor64/multilanguageplugin/api/MultiLanguageAPI-v0.2.0.jar)
-* [0.1.2 to 0.1.4](http://cdn.clout-team.com/rexcantor64/multilanguageplugin/api/MultiLanguageAPI-v0.1.2.jar)
-* [0.1.1](http://cdn.clout-team.com/rexcantor64/multilanguageplugin/api/MultiLanguageAPI-v0.1.1.jar)
-* [0.1.0](http://cdn.clout-team.com/rexcantor64/multilanguageplugin/api/MultiLanguageAPI-v0.1.0.jar)
-* [0.0.5 (and lower)](http://cdn.clout-team.com/rexcantor64/multilanguageplugin/api/MultiLanguageAPI-v0.0.5.jar)
+* [0.5.0 to 0.6.2](http://cdn.rexcantor64.com/multilanguageplugin/api/MultiLanguageAPI-v0.5.0.jar)
+* [0.4.0](http://cdn.rexcantor64.com/multilanguageplugin/api/MultiLanguageAPI-v0.4.0.jar)
+* [0.2.3 to 0.3.3](http://cdn.rexcantor64.com/multilanguageplugin/api/MultiLanguageAPI-v0.2.3.jar)
+* [0.2.2 and 0.2.2b](http://cdn.rexcantor64.com/multilanguageplugin/api/MultiLanguageAPI-v0.2.2.jar)
+* [0.2.1 and 0.2.1b](http://cdn.rexcantor64.com/multilanguageplugin/api/MultiLanguageAPI-v0.2.1.jar)
+* [0.2.0](http://cdn.rexcantor64.com/multilanguageplugin/api/MultiLanguageAPI-v0.2.0.jar)
+* [0.1.2 to 0.1.4](http://cdn.rexcantor64.com/multilanguageplugin/api/MultiLanguageAPI-v0.1.2.jar)
+* [0.1.1](http://cdn.rexcantor64.com/multilanguageplugin/api/MultiLanguageAPI-v0.1.1.jar)
+* [0.1.0](http://cdn.rexcantor64.com/multilanguageplugin/api/MultiLanguageAPI-v0.1.0.jar)
+* [0.0.5 (and lower)](http://cdn.rexcantor64.com/multilanguageplugin/api/MultiLanguageAPI-v0.0.5.jar)
