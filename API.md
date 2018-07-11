@@ -19,7 +19,7 @@ Here are some steps to setup the API correctly:
 
 **Old API Versions Download:**
 
-* [0.5.0 to 0.6.3](http://cdn.rexcantor64.com/multilanguageplugin/api/MultiLanguageAPI-v0.5.0.jar)
+* [0.5.0 to 0.6.4](http://cdn.rexcantor64.com/multilanguageplugin/api/MultiLanguageAPI-v0.5.0.jar)
 * [0.4.0](http://cdn.rexcantor64.com/multilanguageplugin/api/MultiLanguageAPI-v0.4.0.jar)
 * [0.2.3 to 0.3.3](http://cdn.rexcantor64.com/multilanguageplugin/api/MultiLanguageAPI-v0.2.3.jar)
 * [0.2.2 and 0.2.2b](http://cdn.rexcantor64.com/multilanguageplugin/api/MultiLanguageAPI-v0.2.2.jar)
