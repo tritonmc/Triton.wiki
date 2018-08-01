@@ -10,5 +10,5 @@ where lp is the `LanguagePlayer` instance and `player` is the [Spigot Player obj
 To get the Player's language, simply use `lp.getLang()`.
 
 References:  
-* [LanguagePlayer](http://islandcraftgames.net/multilanguageplugin/com/cloutteam/rex/multilanguage/LanguagePlayer.html)  
-* [PlayerData](http://islandcraftgames.net/multilanguageplugin/com/cloutteam/rex/multilanguage/PlayerData.html)
+* [LanguagePlayer](https://rexcantor64.com/multilanguageplugin/javadocs/com/cloutteam/rex/multilanguage/LanguagePlayer.html)  
+* [PlayerData](https://rexcantor64.com/multilanguageplugin/javadocs/com/cloutteam/rex/multilanguage/PlayerData.html)
