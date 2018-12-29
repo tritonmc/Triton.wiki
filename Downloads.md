@@ -16,6 +16,7 @@ Here are some steps to set up the API correctly:
 
 **Old API Versions Download:**
 
+* [1.0.0](https://cdn.rexcantor64.com/triton/api/TritonAPI-v1.0.0.jar)
 * [0.5.0 to 0.6.6](http://cdn.rexcantor64.com/multilanguageplugin/api/MultiLanguageAPI-v0.5.0.jar)
 * [0.4.0](http://cdn.rexcantor64.com/multilanguageplugin/api/MultiLanguageAPI-v0.4.0.jar)
 * [0.2.3 to 0.3.3](http://cdn.rexcantor64.com/multilanguageplugin/api/MultiLanguageAPI-v0.2.3.jar)
