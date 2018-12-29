@@ -1,1 +1,1 @@
-[Spigot Page](https://www.spigotmc.org/resources/multilanguageplugin-9.30331/) ★ [JavaDocs](http://rexcantor64.com/multilanguageplugin/javadocs/) ★ [Documentation](https://www.spigotmc.org/wiki/multilanguageplugin/) ★ [Configuration Guide](https://www.spigotmc.org/wiki/multilanguageplugin-configuration/)
+[Spigot Page](https://www.spigotmc.org/resources/triton.30331/) ★ [JavaDocs](https://triton.rexcantor64.com/javadocs/) ★ [Documentation](https://triton.rexcantor64.com/docs/)
