@@ -10,20 +10,20 @@ Here are some steps to set up the API correctly:
 2. **Add it as a dependency on your IDE**  
  The second step is to add it as your dependency on your IDE. The steps are different for each IDE, but I'll leave a list here to the wiki of the most famous ones.
 
- * [Eclipse](http://stackoverflow.com/questions/3280353/how-to-import-a-jar-in-eclipse)
- * [NetBeans](http://stackoverflow.com/questions/4879903/how-to-add-a-jar-in-netbeans)
+ * [Eclipse](https://stackoverflow.com/questions/3280353/how-to-import-a-jar-in-eclipse)
+ * [NetBeans](https://stackoverflow.com/questions/4879903/how-to-add-a-jar-in-netbeans)
  * [IntelliJ IDEA](https://stackoverflow.com/questions/1051640/correct-way-to-add-external-jars-lib-jar-to-an-intellij-idea-project)
 
 **Old API Versions Download:**
 
 * [1.0.0](https://cdn.rexcantor64.com/triton/api/TritonAPI-v1.0.0.jar)
-* [0.5.0 to 0.6.6](http://cdn.rexcantor64.com/multilanguageplugin/api/MultiLanguageAPI-v0.5.0.jar)
-* [0.4.0](http://cdn.rexcantor64.com/multilanguageplugin/api/MultiLanguageAPI-v0.4.0.jar)
-* [0.2.3 to 0.3.3](http://cdn.rexcantor64.com/multilanguageplugin/api/MultiLanguageAPI-v0.2.3.jar)
-* [0.2.2 and 0.2.2b](http://cdn.rexcantor64.com/multilanguageplugin/api/MultiLanguageAPI-v0.2.2.jar)
-* [0.2.1 and 0.2.1b](http://cdn.rexcantor64.com/multilanguageplugin/api/MultiLanguageAPI-v0.2.1.jar)
-* [0.2.0](http://cdn.rexcantor64.com/multilanguageplugin/api/MultiLanguageAPI-v0.2.0.jar)
-* [0.1.2 to 0.1.4](http://cdn.rexcantor64.com/multilanguageplugin/api/MultiLanguageAPI-v0.1.2.jar)
-* [0.1.1](http://cdn.rexcantor64.com/multilanguageplugin/api/MultiLanguageAPI-v0.1.1.jar)
-* [0.1.0](http://cdn.rexcantor64.com/multilanguageplugin/api/MultiLanguageAPI-v0.1.0.jar)
-* [0.0.5 (and lower)](http://cdn.rexcantor64.com/multilanguageplugin/api/MultiLanguageAPI-v0.0.5.jar)
+* [0.5.0 to 0.6.6](https://cdn.rexcantor64.com/triton/api/MultiLanguageAPI-v0.5.0.jar)
+* [0.4.0](https://cdn.rexcantor64.com/triton/api/MultiLanguageAPI-v0.4.0.jar)
+* [0.2.3 to 0.3.3](https://cdn.rexcantor64.com/triton/api/MultiLanguageAPI-v0.2.3.jar)
+* [0.2.2 and 0.2.2b](https://cdn.rexcantor64.com/triton/api/MultiLanguageAPI-v0.2.2.jar)
+* [0.2.1 and 0.2.1b](https://cdn.rexcantor64.com/triton/api/MultiLanguageAPI-v0.2.1.jar)
+* [0.2.0](https://cdn.rexcantor64.com/triton/api/MultiLanguageAPI-v0.2.0.jar)
+* [0.1.2 to 0.1.4](https://cdn.rexcantor64.com/triton/api/MultiLanguageAPI-v0.1.2.jar)
+* [0.1.1](https://cdn.rexcantor64.com/triton/api/MultiLanguageAPI-v0.1.1.jar)
+* [0.1.0](https://cdn.rexcantor64.com/triton/api/MultiLanguageAPI-v0.1.0.jar)
+* [0.0.5 (and lower)](https://cdn.rexcantor64.com/triton/api/MultiLanguageAPI-v0.0.5.jar)
