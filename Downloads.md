@@ -1,7 +1,7 @@
-Thanks for choosing MLP.
+Thanks for choosing Triton.
 We have an API, so you can integrate it on your plugins on any message, even if it's not supported by the plugin at the moment.
 
-Here are some steps to setup the API correctly:
+Here are some steps to set up the API correctly:
 
 1. **Download the right API version**  
  It's important to have the same version of the plugin installed on the server, so you don't miss any features or try to use some you don't have yet.  
@@ -13,9 +13,6 @@ Here are some steps to setup the API correctly:
  * [Eclipse](http://stackoverflow.com/questions/3280353/how-to-import-a-jar-in-eclipse)
  * [NetBeans](http://stackoverflow.com/questions/4879903/how-to-add-a-jar-in-netbeans)
  * [IntelliJ IDEA](https://stackoverflow.com/questions/1051640/correct-way-to-add-external-jars-lib-jar-to-an-intellij-idea-project)
-
-3. **Hook into MLP**  
- To do this, you can use `MultiLanguagePlugin.get()`, which will return the MLP plugin instance. You can get almost anything with it. Take a look at the sidebar on your right to navigate through the API.
 
 **Old API Versions Download:**
 
