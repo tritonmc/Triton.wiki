@@ -1,7 +1,9 @@
 Thanks for choosing Triton.
 We have an API, so you can integrate it on your plugins on any message, even if it's not supported by the plugin at the moment.
 
-Here are some steps to set up the API correctly:
+You can use Gradle/Maven to add TritonAPI as a dependency. Follow the steps on [JitPack](https://jitpack.io/#Rexcantor/Triton) to do it properly. JavaDocs are included in the repository.
+
+Alternatively, feel free to download the API jar and add it manually:
 
 1. **Download the right API version**  
  It's important to have the same version of the plugin installed on the server, so you don't miss any features or try to use some you don't have yet.  
