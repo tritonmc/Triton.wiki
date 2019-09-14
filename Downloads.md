@@ -18,6 +18,7 @@ Alternatively, feel free to download the API jar and add it manually:
 
 **Old API Versions Download:**
 
+* [2.0.0](https://cdn.rexcantor64.com/triton/api/TritonAPI-v2.0.0.jar)
 * [1.4.0](https://cdn.rexcantor64.com/triton/api/TritonAPI-v1.4.0.jar)
 * [1.3.0 to 1.3.2](https://cdn.rexcantor64.com/triton/api/TritonAPI-v1.3.0.jar)
 * [1.0.0 to 1.2.1](https://cdn.rexcantor64.com/triton/api/TritonAPI-v1.0.0.jar)
