@@ -1,7 +1,64 @@
 Thanks for choosing Triton.
 We have an API, so you can integrate it on your plugins on any message, even if it's not supported by the plugin at the moment.
 
-You can use Gradle/Maven to add TritonAPI as a dependency. Follow the steps on [JitPack](https://jitpack.io/#Rexcantor/Triton) to do it properly. JavaDocs are included in the repository.
+## Adding Triton to your Project
+
+The recommended way to use Triton's API is through the Gradle/Maven artifact.
+Note that the Maven repository mentioned below is only available since
+Triton v3.11.2.
+
+### Gradle (Groovy)
+
+Firstly, add the following repository to your project:
+
+```groovy
+repositories {
+    maven {
+        url "https://repo.diogotc.com/releases"
+    }
+}
+```
+
+Then, you should be able to add the Triton API dependency.
+Make sure to NOT shade it into your plugin by using `compileOnly`.
+
+```groovy
+dependencies {
+    // change the version to whatever the latest one is
+    compileOnly "com.rexcantor64.triton:triton-api:3.11.2"
+}
+```
+
+### Maven
+
+Firstly, add the following repository to your project:
+
+```xml
+<repository>
+  <id>diogotc-repository-releases</id>
+  <name>Diogo Correia's Releases Repository</name>
+  <url>https://repo.diogotc.com/releases</url>
+</repository>
+```
+
+Then, you should be able to add the Triton API dependency.
+Make sure to NOT shade it into your plugin by setting the appropriate `scope`.
+
+```xml
+<dependency>
+  <groupId>com.rexcantor64.triton</groupId>
+  <artifactId>triton-api</artifactId>
+  <!-- change the version to whatever the latest one is -->
+  <version>3.11.2</version>
+  <scope>provided</scope>
+</dependency>
+```
+</details>
+
+## Alternative Downloads
+
+For older versions, a Maven repository might not be available.
+You may try [JitPack](https://jitpack.io/#Rexcantor/Triton) for some versions.
 
 Alternatively, feel free to download the API jar and add it manually:
 
@@ -18,7 +75,7 @@ Alternatively, feel free to download the API jar and add it manually:
 
 **Old API Versions Download:**
 
-For 3.0.0 and up, check the [releases tab](https://github.com/tritonmc/triton/releases).
+For 3.0.0 and up, check the [releases tab](https://github.com/tritonmc/triton/releases) and the aforementioned Maven repositories.
 
 * [2.6.0 to 2.6.4](https://cdn.rexcantor64.com/triton/api/TritonAPI-v2.6.0.jar)
 * [2.5.0 and 2.5.1](https://cdn.rexcantor64.com/triton/api/TritonAPI-v2.5.0.jar)
